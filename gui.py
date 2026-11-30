@@ -220,10 +220,9 @@ processed_frame.pack(
     side="right", padx=20, fill="both", expand=True
 )
 
-
 processed_label = tk.Label(
     processed_frame,
-    text="Processed Image Will Appear Here"
+    text="Processed Image Will Appear Here and Visible After Clicking the Process Image Button" 
 )
 
 processed_label.pack(padx=10, pady=10, expand=True)
